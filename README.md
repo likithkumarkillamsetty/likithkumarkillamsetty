@@ -17,7 +17,7 @@ about building scalable systems and AI-powered applications.
 - Residence Parking System – OCR-based automation system
 
 ## 📈 DSA
-Solved 350+ problems on LeetCode focusing on problem solving
+Solved 380+ problems on LeetCode focusing on problem solving
 and algorithmic thinking.
 
 ## 🌱 Currently Learning
