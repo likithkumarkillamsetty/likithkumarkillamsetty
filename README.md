@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Likith Kumar 👋
 
-<!--
-**likithkumarkillamsetty/likithkumarkillamsetty** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend-focused Computer Science Engineering student passionate
+about building scalable systems and AI-powered applications.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack
+- Java, Spring Boot
+- REST API Development
+- PostgreSQL, MongoDB
+- Docker
+- Retrieval-Augmented Generation (RAG)
+- React
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔥 Featured Projects
+- CodeGraph AI – AI-powered code intelligence platform
+- Event Management System – Full-stack application
+- Residence Parking System – OCR-based automation system
+
+## 📈 DSA
+Solved 350+ problems on LeetCode focusing on problem solving
+and algorithmic thinking.
+
+## 🌱 Currently Learning
+System Design • Distributed Systems • AI Applications
